@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>The Glasswake Atlas — an open world to relight</title>
+<meta name="description" content="Cross one big open world on foot, by wind-cart and by skiff. Relight five beacons, follow the gold route, and bring the finished atlas home.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="title">
+  <div class="card">
+    <div class="compass">✦</div>
+    <h1>The Glasswake Atlas</h1>
+    <p class="tag">One open world. Five dark beacons. One cartographer.</p>
+    <p class="story">The Vale's beacons slept and its roads were forgotten. Cross pinewood,
+    ash, frostfields and dunes — on foot, by wind-cart and by skiff — relight every
+    beacon, and bring the finished atlas home to Port Lumen.</p>
+    <div class="controls">
+      <span><b>WASD / ←↑↓→</b> move</span>
+      <span><b>Shift</b> sprint</span>
+      <span><b>Space / click</b> swing lantern</span>
+      <span><b>E</b> talk · light beacon · open chest</span>
+      <span><b>F</b> ride wind-cart / skiff</span>
+      <span><b>M</b> atlas map</span>
+      <span><b>Q</b> eat herb</span>
+      <span><b>P</b> pause</span>
+    </div>
+    <button id="start-btn">Begin the journey ▸</button>
+    <p class="foot">Follow the gold route on the minimap. Mind the ash sprites after dark.</p>
+  </div>
+</div>
+
+<div id="touch">
+  <div id="joy"><div id="joy-knob"></div></div>
+  <div id="touch-btns">
+    <button id="btn-map" title="Atlas map">M</button>
+    <button id="btn-f" title="Ride">F</button>
+    <button id="btn-b" title="Swing lantern">✦</button>
+    <button id="btn-a" title="Talk / light">E</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
